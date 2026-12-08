@@ -77,7 +77,7 @@ Numbered lists are formatted automatically. For unnumbered lists use a minus sym
 
 Links in markdown include a title that is shown, and a url that is used when accessing the link. `[Google](https://google.com "Google Search")` results in [Google](https://google.com "Google Search"). The second title (`"Google Seach"`) is the title shown when hovering over the link.
 
-If the link does not start with `https://` it is assumed to be a link relative to this page. Through this we can link to other pages in this documentation. `[Home](/..)` results in [Home](/..).
+If the link does not start with `https://` it is assumed to be a link relative to this page. Through this we can link to other pages in this documentation. `[Example section](/examples)` results in [Example section](/examples).
 
 ## Images and Gifs
 
