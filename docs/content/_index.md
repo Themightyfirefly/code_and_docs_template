@@ -1,1 +1,5 @@
-The Documentation
+---
+type: docs
+---
+
+# The Documentation

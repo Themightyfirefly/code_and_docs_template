@@ -1,5 +1,5 @@
 # Hugo configuration file
-title: TUNa Documentation
+title: Docs Template
 
 # import hextra as module
 module:
@@ -22,8 +22,8 @@ menu:
       weight: 1
       params:
         type: search
-    - name: Some Category
-      pageRef: /some_category
+    - name: Examples
+      pageRef: /examples
       weight: 2
     - name: Another Category
       pageRef: /another_category
